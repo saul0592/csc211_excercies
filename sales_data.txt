@@ -1,0 +1,16 @@
+East Q1 4
+East Q2 4
+East Q3 4
+East Q4 4
+West Q1 3
+West Q2 3
+West Q3 3
+West Q4 3
+North Q1 4
+North Q2 4
+North Q3 4
+North Q4 4
+South Q1 4
+South Q2 4
+South Q3 4
+South Q4 4

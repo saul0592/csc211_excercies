@@ -1,0 +1,11 @@
+===== Grocery Store Receipt =====
+ID        Name           Qty       Price     Total     
+1011      Avocado        1         1.22      1.22      
+1012      Tomato         2         0.63      1.26      
+1013      Orange         3         1.83      5.49      
+1014      Mango          4         3.63      14.52     
+1015      Grape          5         3.25      16.25     
+
+Subtotal: $38.74
+Tax (8.875%): $3.43818
+Grand Total: $42.1782
